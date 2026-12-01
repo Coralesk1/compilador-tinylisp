@@ -217,5 +217,24 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# Saídas geradas pelo compilador
+# Saídas geradas pelo compilador (MEPA / DosBox)
 saida/
+*.mep
+*.MEP
+*.1-lexico.txt
+*.2-sintatico.txt
+*.3-semantico.txt
+*.5-execucao.txt
+*.erro.txt
+*.obj
+*.OBJ
+*.exe
+*.EXE
+*.map
+*.MAP
+
+# Arquivos de sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
