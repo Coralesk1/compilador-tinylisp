@@ -7,7 +7,7 @@
             "request": "launch",
             "program": "${workspaceFolder}/main.py",
             "args": [
-                "entrada.lsp"
+                "exemplos/positivos/p06-funcoes-let.lsp", "--executar"
             ],
             "console": "integratedTerminal",
             "justMyCode": true
